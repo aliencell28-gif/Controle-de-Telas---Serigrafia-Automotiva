@@ -1,0 +1,6 @@
+{
+  "name": "Controle de Telas - Serigrafia Automotiva",
+  "description": "Aplicativo PWA para gestão de estoque e reaproveitamento de telas de serigrafia de vidros automotivos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
